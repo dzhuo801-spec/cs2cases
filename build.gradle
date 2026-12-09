@@ -1,0 +1,29 @@
+plugins {
+    id 'fabric-loom' version '1.8.13' apply false
+    id 'net.neoforged.moddev' version '2.0.78' apply false
+}
+
+tasks.register('buildAllJars') {
+    group = 'build'
+    description = 'Builds both Fabric and NeoForge release JARs into build/libs.'
+    dependsOn(':fabric:build', ':neoforge:build')
+    doLast {
+        def outDir = layout.buildDirectory.dir('libs').get().asFile
+        if (outDir.exists()) {
+            outDir.listFiles()?.each { if (it.name.endsWith('.jar')) it.delete() }
+        }
+        outDir.mkdirs()
+        copy {
+            from project(':fabric').layout.buildDirectory.dir('libs')
+            include "${mod_id}-fabric-${minecraft_version}-${mod_version}.jar"
+            exclude "*-sources.jar", "*-dev.jar"
+            into outDir
+        }
+        copy {
+            from project(':neoforge').layout.buildDirectory.dir('libs')
+            include "${mod_id}-neoforge-${minecraft_version}-${mod_version}.jar"
+            exclude "*-sources.jar"
+            into outDir
+        }
+    }
+}

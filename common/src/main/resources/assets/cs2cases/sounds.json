@@ -1,0 +1,62 @@
+{
+  "case_unlock": {
+    "subtitle": "subtitles.cs2cases.case_unlock",
+    "sounds": [
+      {
+        "name": "minecraft:block/iron_trapdoor/open",
+        "volume": 0.9,
+        "pitch": 1.15
+      }
+    ]
+  },
+  "roller_tick": {
+    "subtitle": "subtitles.cs2cases.roller_tick",
+    "sounds": [
+      {
+        "name": "minecraft:note/hat",
+        "volume": 0.65,
+        "pitch": 1.45
+      }
+    ]
+  },
+  "reveal_common": {
+    "subtitle": "subtitles.cs2cases.reveal_common",
+    "sounds": [
+      {
+        "name": "minecraft:random/orb",
+        "volume": 0.85,
+        "pitch": 1.1
+      }
+    ]
+  },
+  "reveal_rare": {
+    "subtitle": "subtitles.cs2cases.reveal_rare",
+    "sounds": [
+      {
+        "name": "minecraft:random/levelup",
+        "volume": 0.85,
+        "pitch": 1.25
+      }
+    ]
+  },
+  "reveal_covert": {
+    "subtitle": "subtitles.cs2cases.reveal_covert",
+    "sounds": [
+      {
+        "name": "minecraft:random/levelup",
+        "volume": 1.0,
+        "pitch": 0.92
+      }
+    ]
+  },
+  "reveal_gold": {
+    "subtitle": "subtitles.cs2cases.reveal_gold",
+    "sounds": [
+      {
+        "name": "minecraft:ui/toast/challenge_complete",
+        "volume": 1.0,
+        "pitch": 1.05
+      }
+    ]
+  }
+}

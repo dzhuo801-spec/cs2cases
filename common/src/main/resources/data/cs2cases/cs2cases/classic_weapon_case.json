@@ -1,0 +1,158 @@
+{
+  "id": "classic_weapon_case",
+  "display_name": "经典武器箱",
+  "description": "还原 CS2 经典 79.92% 蓝 / 15.98% 紫 / 3.2% 粉 / 0.64% 红 / 0.26% 金 概率分布",
+  "accent_color": 15051067,
+  "requires_key": true,
+  "required_key_id": "classic_weapon_case_key",
+  "key_display_name": "经典武器箱钥匙",
+  "allow_universal_key": true,
+  "mob_drop_chance": 0.03,
+  "boss_drop_chance": 0.60,
+  "key_mob_drop_chance": 0.015,
+  "entries": [
+    {
+      "item": "minecraft:iron_sword",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 20.0,
+      "rarity": "mil_spec",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 1.0,
+      "stat_trak_chance": 0.1
+    },
+    {
+      "item": "minecraft:iron_axe",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 20.0,
+      "rarity": "mil_spec",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 1.0,
+      "stat_trak_chance": 0.1
+    },
+    {
+      "item": "minecraft:bow",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 20.0,
+      "rarity": "mil_spec",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 1.0,
+      "stat_trak_chance": 0.1
+    },
+    {
+      "item": "minecraft:shield",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 19.92,
+      "rarity": "mil_spec",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 1.0,
+      "stat_trak_chance": 0.1
+    },
+    {
+      "item": "minecraft:crossbow",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 5.5,
+      "rarity": "restricted",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.8,
+      "stat_trak_chance": 0.12
+    },
+    {
+      "item": "minecraft:diamond_pickaxe",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 5.48,
+      "rarity": "restricted",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.8,
+      "stat_trak_chance": 0.12
+    },
+    {
+      "item": "minecraft:diamond_axe",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 5.0,
+      "rarity": "restricted",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.8,
+      "stat_trak_chance": 0.12
+    },
+    {
+      "item": "minecraft:diamond_sword",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 1.7,
+      "rarity": "classified",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.65,
+      "stat_trak_chance": 0.15
+    },
+    {
+      "item": "minecraft:trident",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 1.5,
+      "rarity": "classified",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.65,
+      "stat_trak_chance": 0.15
+    },
+    {
+      "item": "minecraft:netherite_sword",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 0.4,
+      "rarity": "covert",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.45,
+      "stat_trak_chance": 0.2
+    },
+    {
+      "item": "minecraft:mace",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 0.24,
+      "rarity": "covert",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.45,
+      "stat_trak_chance": 0.2
+    },
+    {
+      "item": "minecraft:elytra",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 0.14,
+      "rarity": "exceedingly_rare",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.08,
+      "stat_trak_chance": 0.25
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "min_count": 2,
+      "max_count": 4,
+      "weight": 0.12,
+      "rarity": "exceedingly_rare",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+plugins {
+    id 'multiloader-common'
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    neoFormVersion = neo_form_version
+    addModdingDependenciesTo(sourceSets.test)
+}
+
+configurations {
+    commonJava {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+    commonResources {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+}
+
+artifacts {
+    commonJava sourceSets.main.java.sourceDirectories.singleFile
+    commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}
+
+dependencies {
+    testRuntimeOnly 'org.junit.platform:junit-platform-console-standalone:1.11.4'
+}
+
+tasks.register('verifyUnitTests', JavaExec) {
+    group = 'verification'
+    description = 'Runs JUnit 5 unit tests cleanly even when the project path contains non-ASCII characters on Windows.'
+    dependsOn tasks.named('testClasses')
+    mainClass = 'org.junit.platform.console.ConsoleLauncher'
+    args 'execute', '--select-class', 'com.cs2cases.CS2CasesCoreTest', '--details=tree'
+    doFirst {
+        environment 'CLASSPATH', sourceSets.test.runtimeClasspath.asPath
+    }
+}

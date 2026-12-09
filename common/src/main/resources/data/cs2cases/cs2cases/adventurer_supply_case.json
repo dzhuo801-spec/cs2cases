@@ -1,0 +1,92 @@
+{
+  "id": "adventurer_supply_case",
+  "display_name": "冒险者免钥匙补给箱",
+  "description": "免钥匙直接开启，展示自定义随机数量区间与稀有度配置",
+  "accent_color": 4942335,
+  "requires_key": false,
+  "required_key_id": "",
+  "key_display_name": "",
+  "allow_universal_key": true,
+  "mob_drop_chance": 0.025,
+  "boss_drop_chance": 0.45,
+  "key_mob_drop_chance": 0.0,
+  "entries": [
+    {
+      "item": "minecraft:cooked_beef",
+      "min_count": 8,
+      "max_count": 24,
+      "weight": 35.0,
+      "rarity": "consumer",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:arrow",
+      "min_count": 16,
+      "max_count": 64,
+      "weight": 30.0,
+      "rarity": "industrial",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:emerald",
+      "min_count": 4,
+      "max_count": 16,
+      "weight": 18.0,
+      "rarity": "mil_spec",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:diamond",
+      "min_count": 3,
+      "max_count": 12,
+      "weight": 10.0,
+      "rarity": "restricted",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "min_count": 2,
+      "max_count": 6,
+      "weight": 4.5,
+      "rarity": "classified",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:totem_of_undying",
+      "min_count": 1,
+      "max_count": 1,
+      "weight": 1.8,
+      "rarity": "covert",
+      "wear_enabled": true,
+      "min_float": 0.0,
+      "max_float": 0.5,
+      "stat_trak_chance": 0.0
+    },
+    {
+      "item": "minecraft:nether_star",
+      "min_count": 1,
+      "max_count": 2,
+      "weight": 0.7,
+      "rarity": "exceedingly_rare",
+      "wear_enabled": false,
+      "min_float": 0.0,
+      "max_float": 0.0,
+      "stat_trak_chance": 0.0
+    }
+  ]
+}
